@@ -1,0 +1,21 @@
+# Git Ignore Configuration for BharatExplore
+
+# Python (Backend) files
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/.env.local
+backend/C:\Users\mahak\.gemini\antigravity-ide\scratch\travel-expert\backend\venv/
+*.log
+
+# Node (Frontend) files
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.eslintcache
+
+# General OS files
+.DS_Store
+Thumbs.db
